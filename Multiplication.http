@@ -1,0 +1,6 @@
+@Multiplication_HostAddress = http://localhost:5127
+
+GET {{Multiplication_HostAddress}}/tables/
+Accept: application/json
+
+###
